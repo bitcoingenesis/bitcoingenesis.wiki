@@ -5,6 +5,8 @@
 
 Во всем остальном Bitcoin Genesis и Bitcoin почти не отличаются. Соответственно, все данные, относящиеся к Bitcoin применимы и к Bitcoin Genesis.
 
+![Bitcoin Genesis](https://github.com/bitcoingenesis/img/blob/master/bitcoingenesis.png?raw=true)
+
 ## - Можно ли сказать, что Bitcoin Genesis - клон Bitcoin?
 - Да, можно сказать и так. Кошелек Bitcoin Genesis – это клон Bitcoin Core (официального кошелька Bitcoin) версии 0.8.6, в которой еще сохранилась возможность самостоятельно создавать монетки. Структура блокчейна у Bitcoin Genesis и Bitcoin полностью идентична. 
 
