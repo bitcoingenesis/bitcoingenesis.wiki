@@ -1,1 +1,0 @@
-Руководство к Bitcoin Genesis
