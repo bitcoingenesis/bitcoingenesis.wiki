@@ -10,6 +10,8 @@
 
 Можно сказать, что Bitcoin Genesis - это Bitcoin образца 2009 года, когда люди бесплатно делали эти монетки, которые сегодня стоят по $10.000 за одну штуку.
 
+Многие из этих людей стали долларовыми миллионерами.
+
 Не упустите свой шанс.  
 
 ![Bitcoin Genesis](https://github.com/bitcoingenesis/img/blob/master/bitcoingenesis.png?raw=true)
