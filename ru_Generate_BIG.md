@@ -1,4 +1,4 @@
-Начать генерировать монетки Bitcoin Genesis неимоверно просто. Скачиваете последнюю версию клиента для Windows здесь: https://github.com/bitcoingenesis/bitcoingenesis/releases копируете его в любую папку или на рабочий стол и запускаете. В открывшемся окне выбираете "Помощь" или далее -> "Окно отладки"
+Начать генерировать монетки Bitcoin Genesis неимоверно просто. Скачиваете последнюю версию клиента для Windows здесь: https://github.com/bitcoingenesis/bitcoingenesis/releases копируете его в любую папку (установка не требуется) или на рабочий стол и запускаете. В открывшемся окне выбираете "Помощь" или далее -> "Окно отладки"
 
 ![Bitcoin Genesis Окно отладки](https://github.com/bitcoingenesis/img/blob/master/ru/ru_2_debagwindow.png?raw=true)
 
