@@ -1,5 +1,7 @@
 ## [RU]
 
+[Bitcoin Genesis - быстрый старт!](https://github.com/bitcoingenesis/bitcoingenesis/wiki/ru_Start)
+
 [Bitcoin Genesis - вопросы и ответы](https://github.com/bitcoingenesis/bitcoingenesis/wiki/ru_FAQ)
 
 [Администраторам популярных групп и аккаунтов в соцсетях - Bitcoin Genesis баунти](https://github.com/bitcoingenesis/bitcoingenesis/wiki/ru_Bounty)
