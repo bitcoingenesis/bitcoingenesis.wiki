@@ -6,7 +6,7 @@
 
 Общее количество монеток Bitcoin Genesis, как и в исходном Bitcoin, не превысит 21.000.000. И основная часть из них еще не добыта и ждет своего героя-добытчика.
 
-Вы можете самостоятельно [создавать монетки Bitcoin Genesis](https://github.com/bitcoingenesis/bitcoingenesis/wiki/ru_Generate_BIG) - тогда как в исходном Bitcoin такой возможности давно уже нет.  
+Вы можете самостоятельно [создавать (добывать) монетки Bitcoin Genesis](https://github.com/bitcoingenesis/bitcoingenesis/wiki/ru_Generate_BIG) - тогда как в исходном Bitcoin такой возможности давно уже нет.  
 
 Можно сказать, что Bitcoin Genesis - это Bitcoin образца 2009 года, когда люди бесплатно делали эти монетки, которые сегодня стоят по $10.000 за одну штуку.
 
